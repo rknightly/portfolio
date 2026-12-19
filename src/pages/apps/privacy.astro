@@ -1,0 +1,61 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import Nav from "../../components/Nav.astro";
+import Footer from "../../components/Footer.astro";
+import "../../styles/global.css";
+
+// Apps this policy covers. Add a game here once its ads and analytics are removed.
+const apps = ["3017"];
+const effectiveDate = "December 19, 2026";
+---
+
+<Layout
+  title="App Privacy Policy | Knighted Games"
+  description="Privacy policy for Knighted Games apps: no personal data is collected."
+>
+  <Nav />
+  <main class="pt-24 pb-24">
+    <article class="max-w-3xl mx-auto px-6 space-y-6 text-gray-700 leading-relaxed">
+      <h1 class="text-3xl font-bold text-gray-900">Knighted Games App Privacy Policy</h1>
+      <p class="text-sm text-gray-500">Effective {effectiveDate}</p>
+
+      <p>
+        This policy covers the following Knighted Games apps for iPhone and iPad:
+        <strong>{apps.join(", ")}</strong>.
+      </p>
+
+      <h2 class="text-xl font-semibold text-gray-900 pt-4">Data we collect</h2>
+      <p>
+        None. These apps do not collect, store on a server, share, or sell any personal
+        information. They contain no advertising, no analytics or tracking tools, and no
+        accounts or sign-in.
+      </p>
+
+      <h2 class="text-xl font-semibold text-gray-900 pt-4">Data stored on your device</h2>
+      <p>
+        Game settings and your high score are saved only on your device. They are never
+        sent to us or to anyone else, and they are removed if you delete the app.
+      </p>
+
+      <h2 class="text-xl font-semibold text-gray-900 pt-4">App Store ratings</h2>
+      <p>
+        If you choose to rate an app, the rating is handled by Apple through the App Store,
+        under <a class="text-accent hover:text-accent-hover" href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.
+        We do not receive any personal information from it.
+      </p>
+
+      <h2 class="text-xl font-semibold text-gray-900 pt-4">Children</h2>
+      <p>
+        Because the apps collect no personal information, they collect none from children.
+      </p>
+
+      <h2 class="text-xl font-semibold text-gray-900 pt-4">Changes and contact</h2>
+      <p>
+        If this policy changes, the updated version will be posted on this page with a new
+        effective date. For questions, use the contact options on the
+        <a class="text-accent hover:text-accent-hover" href="http://knightedgames.weebly.com">Knighted Games support site</a>.
+      </p>
+    </article>
+  </main>
+  <Footer />
+</Layout>
