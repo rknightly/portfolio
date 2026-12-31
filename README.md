@@ -4,7 +4,7 @@ Personal portfolio site built with [Astro](https://astro.build/) and [Tailwind C
 
 ## Stack
 
-- **Astro v5** — static site builder, compiles to pure HTML with zero JS by default
+- **Astro v7** — static site builder, compiles to pure HTML with zero JS by default
 - **Tailwind CSS v4** — utility-first styling via Vite plugin
 - **TypeScript** — typed content data
 
