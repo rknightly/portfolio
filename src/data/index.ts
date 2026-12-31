@@ -26,7 +26,7 @@ export const hero = {
 };
 
 export const about = {
-  image: "/images/profile.png",
+  image: "/images/profile.webp",
   paragraphs: [
     "I'm a software engineer at Apple, where I build native macOS apps in Swift that power Apple's CRM workflows. I design and ship features end-to-end, and build foundational frameworks used by teams across the organization.",
     "I've been shipping software since high school, when I published my first iOS games on the App Store. I went on to study Computer Science and Mathematics at Rice University, graduating magna cum laude, and interned at Amazon before joining Apple.",
@@ -103,7 +103,7 @@ export const featuredProjects: Project[] = [
     title: "Knighted Games",
     description: "Independently wrote and published 14 different iOS applications.",
     detail: "Used both Xcode/Swift and Unity/C# for development. Games have more than 100,000 downloads collectively.",
-    image: "/images/flydrive.png",
+    image: "/images/flydrive.webp",
     url: "http://knightedgames.weebly.com/",
   },
 ];

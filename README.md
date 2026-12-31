@@ -45,4 +45,4 @@ npm run preview    # Preview production build locally
 
 ## Deployment
 
-Deployed to [Netlify](https://www.netlify.com/). Pushing to `master` triggers a production build. Pull requests get automatic deploy previews.
+Deployed to [Netlify](https://www.netlify.com/). Pushing to `main` triggers a production build. Pull requests get automatic deploy previews.
