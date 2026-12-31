@@ -104,7 +104,7 @@ export const featuredProjects: Project[] = [
     description: "Independently wrote and published 14 different iOS applications.",
     detail: "Used both Xcode/Swift and Unity/C# for development. Games have more than 100,000 downloads collectively.",
     image: "/images/flydrive.webp",
-    url: "http://knightedgames.weebly.com/",
+    url: "https://games.ryanknightly.com/",
   },
 ];
 
